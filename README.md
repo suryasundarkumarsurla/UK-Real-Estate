@@ -512,31 +512,6 @@ This project demonstrates practical implementation of:
 
 ---
 
-# 📂 Repository Structure
-
-```text
-UK-Real-Estate-Performance-Intelligence/
-│
-├── index.html
-├── README.md
-│
-├── assets/
-│   ├── images/
-│   │   ├── landing-page.png
-│   │   ├── executive-overview.png
-│   │   ├── sales-performance.png
-│   │   ├── agent-performance.png
-│   │   ├── rental-market.png
-│   │   ├── market-pulse.png
-│   │   └── buyer-affordability.png
-│   │
-│   └── screenshots/
-│
-└── docs/
-```
-
----
-
 # 📊 Report Coverage
 
 | Area          | Coverage                                          |

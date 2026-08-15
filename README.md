@@ -235,22 +235,6 @@ A **Select Metric** slicer powered by:
 DIM_MetricSelector
 ```
 
-allows the headline KPI to dynamically switch between available metrics.
-
-### What-If Scenario Modelling
-
-Two scenario controls allow users to explore:
-
-* LTV Scenario
-* Mortgage Rate Scenario
-
-These are powered by:
-
-```text
-DIM_LTVParameter
-DIM_MortgageRateParameter
-```
-
 ### Analysis
 
 * Buyers by Type

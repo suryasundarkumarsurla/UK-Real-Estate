@@ -410,19 +410,6 @@ These are used to identify:
 
 The anomaly analysis is surfaced through tables and the hidden regional Z-score scatter page.
 
----
-
-## 🧭 In-Report Navigation
-
-The report uses a consistent page-navigation experience across the analytical pages.
-
-Users can move between report sections through a custom page navigator, while the landing page uses:
-
-```text
-Enter Report →
-```
-
-to start the analytical journey.
 
 ---
 
